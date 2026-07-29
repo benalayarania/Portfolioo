@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Rania Ben Alaya | Developer & IoT Enthusiast</title>
+<meta name="description" content="Portfolio of Rania Ben Alaya – Computer Science graduate, IoT & Web Developer from Nabeul, Tunisia."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<!-- Particle Canvas -->
+<canvas id="particles"></canvas>
+
+<!-- Navigation -->
+<nav id="navbar">
+  <div class="nav-logo">RBA<span class="dot">.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle">☰</button>
+</nav>
+
+<!-- Hero -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Rania<br/><span class="gradient-text">Ben Alaya</span></h1>
+      <div class="hero-typewriter"><span id="typed"></span><span class="cursor">|</span></div>
+      <p class="hero-desc">Computer Science graduate from Nabeul, Tunisia — passionate about IoT, Web Development, and building meaningful digital experiences.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Contact Me</a>
+        <a href="#projects" class="btn btn-outline">View Projects</a>
+      </div>
+      <div class="hero-social">
+        <a href="https://linkedin.com/in/rania-ben-alaya" target="_blank" class="social-btn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://github.com/rania-ben-alaya" target="_blank" class="social-btn" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="mailto:benalayarania28@gmail.com" class="social-btn" title="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image-ring ring1"></div>
+      <div class="hero-image-ring ring2"></div>
+      <div class="hero-image-ring ring3"></div>
+      <div class="hero-photo-container">
+        <img src="rania.png" alt="Rania Ben Alaya" class="hero-photo" id="heroPhoto"/>
+      </div>
+      <div class="floating-badge badge1"><span>🎓</span> Baccalauréat 2024</div>
+      <div class="floating-badge badge2"><span>🌐</span> IoT Dev</div>
+      <div class="floating-badge badge3"><span>💻</span> Web Dev</div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><div class="scroll-dot"></div></div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+    <div class="about-grid">
+      <div class="about-card glass-card">
+        <div class="about-icon">🚀</div>
+        <h3>Who I Am</h3>
+        <p>A motivated Computer Science graduate with a Baccalauréat (2024) Abdlaziz alkhouja high school . I'm passionate about IoT systems, web development, and creating tech solutions that solve real-world problems.</p>
+      </div>
+      <div class="about-card glass-card">
+        <div class="about-icon">🎯</div>
+        <h3>What I Do</h3>
+        <p>I build responsive web applications (e-commerce, portfolios, medical systems , IoT systems ... ), develop IoT projects (driver drowsiness detection), and continuously expand my skillset through certifications.</p>
+      </div>
+      <div class="about-card glass-card">
+        <div class="about-icon">🌍</div>
+        <h3>Languages</h3>
+        <div class="lang-list">
+          <span class="lang-badge">🇹🇳 Arabic — Native</span>
+          <span class="lang-badge">🇫🇷 French — B1</span>
+          <span class="lang-badge">🇬🇧 English — B1</span>
+          <span class="lang-badge">🇩🇪 German — B2</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <div class="container">
+    <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+    <div class="skills-categories">
+      <div class="skill-category glass-card">
+        <h3>🌐 Web Technologies</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">PHP</span>
+          <span class="skill-tag">Bootstrap</span>
+          <span class="skill-tag">WordPress</span>
+          <span class="skill-tag">Shopify</span>
+        </div>
+      </div>
+      <div class="skill-category glass-card">
+        <h3>⚙️ Programming & IoT</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">C++</span>
+          <span class="skill-tag">Arduino</span>
+          <span class="skill-tag">OpenCV</span>
+          <span class="skill-tag">IoT Systems</span>
+          <span class="skill-tag">Embedded Systems</span>
+        </div>
+      </div>
+      <div class="skill-category glass-card">
+        <h3>🎨 Design & Tools</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">UI/UX Design</span>
+          <span class="skill-tag">Responsive Design</span>
+          <span class="skill-tag">Google Analytics</span>
+          <span class="skill-tag">E-Commerce</span>
+          <span class="skill-tag">Git</span>
+        </div>
+      </div>
+      <div class="skill-category glass-card">
+        <h3>🤝 Soft Skills</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Communication</span>
+          <span class="skill-tag">Organisation</span>
+          <span class="skill-tag">Team Work</span>
+          <span class="skill-tag">Problem Solving</span>
+          <span class="skill-tag">Adaptability</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+    <div class="projects-grid">
+      <div class="project-card glass-card" data-tilt>
+        <div class="project-icon">😴</div>
+        <div class="project-badge">IoT + AI</div>
+        <h3>Driver Drowsiness Detection</h3>
+        <p>A real-time IoT system that detects driver fatigue using computer vision, Eye Aspect Ratio (EAR) analysis, and alert mechanisms to prevent road accidents.</p>
+        <div class="project-tech">
+          <span>Python</span><span>OpenCV</span><span>Arduino</span><span>IoT</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/rania-ben-alaya" target="_blank" class="proj-link">View Code →</a>
+        </div>
+      </div>
+      <div class="project-card glass-card" data-tilt>
+        <div class="project-icon">🏥</div>
+        <div class="project-badge">Full Stack</div>
+        <h3>MediCare TN</h3>
+        <p>A full-stack medical cabinet management platform supporting multi-role access (Doctor, Secretary, Patient), appointment scheduling, medical records, and billing.</p>
+        <div class="project-tech">
+          <span>Node.js</span><span>React</span><span>MySQL</span><span>Express</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/rania-ben-alaya" target="_blank" class="proj-link">View Code →</a>
+        </div>
+      </div>
+      <div class="project-card glass-card" data-tilt>
+        <div class="project-icon">🛍️</div>
+        <div class="project-badge">E-Commerce</div>
+        <h3>E-Commerce Websites</h3>
+        <p>Designed and developed multiple responsive e-commerce websites using WordPress, Shopify, and custom HTML/CSS/JS/PHP, optimized for performance and conversion.</p>
+        <div class="project-tech">
+          <span>WordPress</span><span>Shopify</span><span>PHP</span><span>JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/rania-ben-alaya" target="_blank" class="proj-link">View Code →</a>
+        </div>
+      </div>
+      <div class="project-card glass-card" data-tilt>
+        <div class="project-icon">💼</div>
+        <div class="project-badge">Portfolio</div>
+        <h3>Personal Portfolio</h3>
+        <p>This very website — a modern, 3D animated, fully responsive portfolio showcasing skills, projects and experience with particle effects and glassmorphism design.</p>
+        <div class="project-tech">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Canvas</span>
+        </div>
+        <div class="project-links">
+          <a href="#hero" class="proj-link">You're Here →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience">
+  <div class="container">
+    <h2 class="section-title">My <span class="gradient-text">Experience</span></h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass-card">
+          <div class="timeline-date">Jul 2026 — Sep 2026</div>
+          <div class="timeline-badge">IoT Internship</div>
+          <h3>IoT Intern</h3>
+          <p class="timeline-company">🏢 Tech Company — Tunisia</p>
+          <p>Hands-on internship in Internet of Things: working with sensors, embedded programming, Arduino, and connected systems. Applied computer vision techniques for real-world safety solutions.</p>
+          <div class="timeline-skills"><span>IoT</span><span>Arduino</span><span>Python</span><span>OpenCV</span><span>Sensors</span></div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass-card">
+          <div class="timeline-date">Oct 2025 — Apr 2026</div>
+          <div class="timeline-badge">6 Months</div>
+          <h3>Reception & Administration Intern</h3>
+          <p class="timeline-company">🏫 École Privée Ajyal Alghad — Tunisia</p>
+          <p>Managed front-desk reception and administrative operations at a private school. Developed strong communication, organizational and interpersonal skills through daily interaction with students, parents and staff.</p>
+          <div class="timeline-skills"><span>Communication</span><span>Organisation</span><span>Administration</span><span>Public Relations</span></div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass-card">
+          <div class="timeline-date">2024</div>
+          <div class="timeline-badge">Diploma</div>
+          <h3>Baccalauréat — Computer Science</h3>
+          <p class="timeline-company">🎓 Nabeul, Tunisia</p>
+          <p>Graduated with a Baccalauréat in Computer Science, building a strong foundation in programming, algorithms, networks, and information systems.</p>
+          <div class="timeline-skills"><span>Algorithms</span><span>Programming</span><span>Networks</span><span>Databases</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications">
+  <div class="container">
+    <h2 class="section-title">Certifications &amp; <span class="gradient-text">Courses</span></h2>
+    <div class="certs-grid">
+      <div class="cert-card glass-card">
+        <div class="cert-logo">📊</div>
+        <div class="cert-info">
+          <h4>Google Analytics Certification</h4>
+          <p>Google — 2026</p>
+        </div>
+        <div class="cert-year">2026</div>
+      </div>
+      <div class="cert-card glass-card">
+        <div class="cert-logo">🤖</div>
+        <div class="cert-info">
+          <h4>Claude AI Fluency for Students</h4>
+          <p>Anthropic Education — 2026</p>
+        </div>
+        <div class="cert-year">2026</div>
+      </div>
+      <div class="cert-card glass-card">
+        <div class="cert-logo">🔐</div>
+        <div class="cert-info">
+          <h4>Choosing a Career in Cybersecurity</h4>
+          <p>LinkedIn Learning — Jun 2024</p>
+        </div>
+        <div class="cert-year">2024</div>
+      </div>
+      <div class="cert-card glass-card">
+        <div class="cert-logo">🛡️</div>
+        <div class="cert-info">
+          <h4>Cybersecurity Awareness: Terminology</h4>
+          <p>LinkedIn Learning — Jun 2024</p>
+        </div>
+        <div class="cert-year">2024</div>
+      </div>
+      <div class="cert-card glass-card">
+        <div class="cert-logo">✨</div>
+        <div class="cert-info">
+          <h4>Exploring Generative AI</h4>
+          <p>LinkedIn Learning — Jun 2024</p>
+        </div>
+        <div class="cert-year">2024</div>
+      </div>
+      <div class="cert-card glass-card">
+        <div class="cert-logo">🎨</div>
+        <div class="cert-info">
+          <h4>UI/UX Design</h4>
+          <p>Great Learning Academy — 2024</p>
+        </div>
+        <div class="cert-year">2024</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <h3>Let's work together!</h3>
+        <p>I'm open to internships, freelance projects, and full-time opportunities. Feel free to reach out!</p>
+        <div class="contact-items">
+          <a href="mailto:benalayarania28@gmail.com" class="contact-item glass-card">
+            <span class="contact-icon">📧</span>
+            <div>
+              <small>Email</small>
+              <p>benalayarania28@gmail.com</p>
+            </div>
+          </a>
+          <a href="tel:+21653673420" class="contact-item glass-card">
+            <span class="contact-icon">📱</span>
+            <div>
+              <small>Phone</small>
+              <p>+216 53 673 420</p>
+            </div>
+          </a>
+          <a href="#" class="contact-item glass-card">
+            <span class="contact-icon">📍</span>
+            <div>
+              <small>Location</small>
+              <p>Nabeul, Tunisia</p>
+            </div>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form glass-card" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="name" placeholder="Your Name" required/>
+          <label for="name">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Your Email" required/>
+          <label for="email">Your Email</label>
+        </div>
+        <div class="form-group">
+          <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          <label for="message">Your Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="sendBtn">Send Message 🚀</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span class="gradient-text">Rania Ben Alaya</span> — Built with ❤️ from Nabeul, Tunisia</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
